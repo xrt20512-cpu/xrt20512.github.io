@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://xrt20512.github.io//sitemap.xml
